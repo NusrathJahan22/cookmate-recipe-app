@@ -48,7 +48,7 @@ final List<Recipe> recipes = [
       'Salt and oil',
     ],
     instructions: [
-      'Wash and soak the rice.',
+      'Wash and soak the rice properly.',
       'Marinate chicken with yogurt and spices.',
       'Fry onions until golden brown.',
       'Cook chicken with tomatoes and spices.',
@@ -66,7 +66,7 @@ final List<Recipe> recipes = [
     servings: 3,
     ingredients: [
       '500g chicken',
-      '2 onions',
+      '3 onions',
       '2 tomatoes',
       'Ginger garlic paste',
       'Turmeric powder',
