@@ -139,7 +139,7 @@ final List<Recipe> recipes = [
     ],
   ),
   Recipe(
-    name: 'Chicken Soup',
+    name: 'Chicken Soup 05',
     image: 'assets/images/chicken_soup.jpg',
     description: 'Warm, healthy and comforting chicken soup.',
     cookingTime: 30,
@@ -167,7 +167,7 @@ final List<Recipe> recipes = [
     ],
   ),
   Recipe(
-    name: 'Chicken Tikka',
+    name: 'Chicken Tikka 06',
     image: 'assets/images/chicken_tikka.jpg',
     description: 'Spicy and smoky grilled chicken tikka.',
     cookingTime: 35,
@@ -192,7 +192,7 @@ final List<Recipe> recipes = [
     ],
   ),
   Recipe(
-    name: 'Honey Garlic Chicken',
+    name: 'Honey Garlic Chicken 07',
     image: 'assets/images/honey_garlic_chicken.jpg',
     description: 'Sweet and savory chicken with garlic sauce.',
     cookingTime: 25,
@@ -217,10 +217,10 @@ final List<Recipe> recipes = [
     ],
   ),
   Recipe(
-    name: 'Chicken Pasta',
+    name: 'Chicken Pasta 08',
     image: 'assets/images/chicken_pasta.jpg',
     description: 'Creamy and delicious chicken pasta.',
-    cookingTime: 30,
+    cookingTime: 25,
     servings: 2,
     ingredients: [
       '200g pasta',
@@ -248,8 +248,8 @@ final List<Recipe> recipes = [
 
 // ================= APP COLORS =================
 
-const Color primaryColor = Color(0xFFFF7900);
-const Color backgroundColor = Color(0xFFFFF8F2);
+const Color primaryColor = Color(0xFFFFDD00);
+const Color backgroundColor = Color(0xFFFFF7F2);
 
 // ================= MAIN APP =================
 
