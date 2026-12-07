@@ -32,10 +32,10 @@ class Recipe {
 
 final List<Recipe> recipes = [
   Recipe(
-    name: 'Chicken Biryani',
+    name: 'Chicken Biryani 01',
     image: 'assets/images/chicken_biryani.jpg',
     description: 'Delicious chicken biryani with aromatic spices.',
-    cookingTime: 45,
+    cookingTime: 20,
     servings: 4,
     ingredients: [
       '500g chicken',
@@ -59,7 +59,7 @@ final List<Recipe> recipes = [
     ],
   ),
   Recipe(
-    name: 'Chicken Curry',
+    name: 'Chicken Curry 02',
     image: 'assets/images/chicken_curry.jpg',
     description: 'Traditional spicy and flavorful chicken curry.',
     cookingTime: 35,
@@ -87,7 +87,7 @@ final List<Recipe> recipes = [
     ],
   ),
   Recipe(
-    name: 'Chicken Fried Rice',
+    name: 'Chicken Fried Rice 03',
     image: 'assets/images/chicken_fried_rice.jpg',
     description: 'Quick and tasty homemade chicken fried rice.',
     cookingTime: 20,
@@ -114,7 +114,7 @@ final List<Recipe> recipes = [
     ],
   ),
   Recipe(
-    name: 'Grilled Garlic Chicken',
+    name: 'Grilled Garlic Chicken 04',
     image: 'assets/images/grilled_chicken.jpg',
     description: 'Juicy grilled chicken with delicious garlic flavor.',
     cookingTime: 40,
