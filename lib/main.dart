@@ -213,7 +213,7 @@ final List<Recipe> recipes = [
       'Cook chicken until fully cooked.',
       'Pour in the honey garlic sauce.',
       'Stir until the sauce thickens.',
-      'Serve with steamed rice.',
+      'Serve with steamed rice enjoy your food .',
     ],
   ),
   Recipe(
@@ -241,7 +241,7 @@ final List<Recipe> recipes = [
       'Season with salt and pepper.',
       'Add cooked pasta.',
       'Mix and add Parmesan cheese.',
-      'Serve warm.',
+      'Serve warm Enjoy your food .',
     ],
   ),
 ];
