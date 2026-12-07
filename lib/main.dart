@@ -392,14 +392,14 @@ class _HomeScreenState extends State<HomeScreen> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              '🍽️ Chicken Recipes',
+              '🍽️ Chicken Recipes With jahan  ',
               style: TextStyle(
                 fontWeight: FontWeight.bold,
                 fontSize: 23,
               ),
             ),
             Text(
-              'Delicious Recipes at Your Hand',
+              'Delicious Recipes at Your Hand Enjoy my recipes',
               style: TextStyle(fontSize: 12),
             ),
           ],
@@ -428,7 +428,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 });
               },
               decoration: InputDecoration(
-                hintText: 'Search chicken recipes...',
+                hintText: 'Search Jahan chicken recipes...',
                 prefixIcon: const Icon(
                   Icons.search,
                   color: primaryColor,
