@@ -127,6 +127,7 @@ final List<Recipe> recipes = [
       'Black pepper',
       'Salt',
       'Mixed herbs',
+      'herb',
     ],
     instructions: [
       'Mix garlic, oil, lemon juice and herbs.',
@@ -179,6 +180,7 @@ final List<Recipe> recipes = [
       'Chili powder',
       'Garam masala',
       'Lemon juice',
+      'juice',
       'Salt',
     ],
     instructions: [
@@ -205,6 +207,7 @@ final List<Recipe> recipes = [
       '1 tablespoon olive oil',
       'Black pepper',
       'Salt',
+      '1  egg',
     ],
     instructions: [
       'Cut chicken into pieces.',
@@ -248,7 +251,7 @@ final List<Recipe> recipes = [
 
 // ================= APP COLORS =================
 
-const Color primaryColor = Color(0xFFFFDD00);
+const Color primaryColor = Color(0xFFFF4D00);
 const Color backgroundColor = Color(0xFFFFF7F2);
 
 // ================= MAIN APP =================
@@ -766,7 +769,7 @@ class _RecipeDetailsScreenState
                   const SizedBox(height: 25),
 
                   // INGREDIENTS HEADING
-                  sectionTitle('Ingredients 🥕'),
+                  sectionTitle('Ingredients 08🥕'),
 
                   const SizedBox(height: 12),
 
